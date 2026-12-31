@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import { CalendarPlus } from "lucide-react";
 
-const TARGET_DATE = new Date("2027-01-24T00:00:00+01:00").getTime();
+const TARGET_DATE = new Date("2027-01-24T10:00:00+01:00").getTime();
 
 function computeTimeLeft() {
   const diff = Math.max(0, TARGET_DATE - Date.now());
@@ -19,10 +19,10 @@ const GOOGLE_CALENDAR_URL =
   "https://calendar.google.com/calendar/render?action=TEMPLATE" +
   "&text=" +
   encodeURIComponent("Nikah — Raja Sadaf & Mabrouk Aya") +
-  "&dates=20270124/20270125" +
+  "&dates=20270124T090000Z/20270124T120000Z" +
   "&details=" +
   encodeURIComponent(
-    "Nikah of Raja Sadaf & Mabrouk Aya at the Islamic Cultural Centre of Italy and Grand Mosque of Rome."
+    "Nikah of Raja Sadaf & Mabrouk Aya at 10:00 AM at the Islamic Cultural Centre of Italy and Grand Mosque of Rome."
   ) +
   "&location=" +
   encodeURIComponent(

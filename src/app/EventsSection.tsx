@@ -19,7 +19,7 @@ const EVENTS: WeddingEvent[] = [
     id: "nikah",
     title: "Nikah",
     date: "Sunday, 24 January 2027",
-    time: "Time to be announced",
+    time: "10:00 AM",
     venue:
       "Islamic Cultural Centre of Italy and Grand Mosque of Rome, Viale della Moschea, 85, 00197 Roma RM",
     mapUrl:
