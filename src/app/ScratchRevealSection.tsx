@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { RotateCcw } from "lucide-react";
 
 export default function ScratchRevealSection() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -185,9 +184,6 @@ export default function ScratchRevealSection() {
       />
 
       <div className="m1-scratch-content">
-        <p className="m1-eyebrow m1-reveal" style={{ marginBottom: 10 }}>
-          Scratch to Reveal
-        </p>
         <h2 className="m1-scratch-title m1-reveal">A Moment to Cherish</h2>
         <p className="m1-scratch-sub m1-reveal">
           Gently scratch the frame to reveal our special moment.
@@ -234,17 +230,6 @@ export default function ScratchRevealSection() {
             draggable={false}
           />
         </div>
-
-        {hasStarted && (
-          <button
-            type="button"
-            className="m1-scratch-reset"
-            onClick={initCanvas}
-          >
-            <RotateCcw size={11} strokeWidth={1.9} />
-            <span>Scratch again</span>
-          </button>
-        )}
       </div>
     </section>
   );
